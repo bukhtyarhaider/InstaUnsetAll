@@ -52,8 +52,8 @@ This is an independent utility and is not affiliated with, endorsed by, or spons
 - **Category:** Productivity
 - **Language:** English
 - **Mature content:** No
-- **Homepage URL:** `https://github.com/bukhtyarhaider/InstaUnsetAll`
-- **Support URL:** `https://github.com/bukhtyarhaider/InstaUnsetAll/issues`
+- **Homepage URL:** `https://bukhtyarhaider.github.io/InstaUnsetAll/`
+- **Support URL:** `https://bukhtyarhaider.github.io/InstaUnsetAll/support.html`
 
 ### Listing artwork
 
@@ -118,10 +118,10 @@ Check all three required certifications:
 ### Privacy policy URL
 
 ```text
-https://github.com/bukhtyarhaider/InstaUnsetAll/blob/main/PRIVACY.md
+https://bukhtyarhaider.github.io/InstaUnsetAll/privacy.html
 ```
 
-This repository and policy URL are public.
+This policy URL is public and presents the same disclosures as the repository policy.
 
 ## Distribution
 
