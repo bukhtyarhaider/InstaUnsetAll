@@ -1,7 +1,7 @@
-# Insta Unsend All
+# Unsend This Chat for Instagram
 
 <p align="center">
-  <img src="assets/brand-mark.png" width="112" alt="Insta Unsend All rewind-message mark" />
+  <img src="assets/brand-mark.png" width="112" alt="Unsend This Chat rewind-message mark" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 > [!WARNING]
 > Unsending is permanent. A message removed with Instagram’s **Unsend** action cannot be restored by this extension.
 
-Insta Unsend All scans the currently open Instagram DM, loads older history, counts only messages sent from your profile, and unsends them with visible progress. It stays locked to the detected conversation so a tab or chat change stops the run safely.
+Unsend This Chat for Instagram scans the currently open Instagram DM, loads older history, counts only messages sent from your profile, and unsends them with visible progress. It stays locked to the detected conversation so a tab or chat change stops the run safely.
 
 This is an independent utility and is not affiliated with, endorsed by, or sponsored by Instagram or Meta.
 
@@ -42,11 +42,11 @@ This is an independent utility and is not affiliated with, endorsed by, or spons
 2. Enable **Developer mode**.
 3. Click **Load unpacked**.
 4. Select the `InstaUnset` folder containing `manifest.json`.
-5. Pin **Insta Unsend All** from Chrome’s Extensions menu if you want quicker access.
+5. Pin **Unsend This Chat for Instagram** from Chrome’s Extensions menu if you want quicker access.
 
 ### From the ZIP
 
-1. Extract `Insta-Unsend-All.zip` to a permanent folder.
+1. Extract `Unsend-This-Chat-for-Instagram.zip` to a permanent folder.
 2. Follow the **From this folder** steps above and select the extracted folder.
 
 Chrome cannot load the ZIP directly; it must be extracted first.
@@ -67,7 +67,7 @@ You can reopen the popup to check progress or select **Stop**. If Instagram inte
 
 Chrome displays a banner similar to:
 
-> “Insta Unsend All started debugging this browser”
+> “Unsend This Chat for Instagram started debugging this browser”
 
 This is expected during the unsend phase. Instagram reveals each message’s menu only after a trusted pointer hover, so the extension uses Chrome’s debugging input command to move and click the pointer on the active message controls.
 
@@ -83,7 +83,6 @@ The debugging session:
 
 | Permission | Why it is needed |
 | --- | --- |
-| `activeTab` | Identifies the active Instagram conversation selected by the user. |
 | `debugger` | Sends trusted pointer hover and click events required to reveal and use Instagram’s message menu. |
 | `https://www.instagram.com/*` | Runs the conversation scanner and unsend workflow on Instagram pages only. |
 
@@ -124,7 +123,7 @@ Instagram frequently updates its page structure. Reload the conversation and try
 ### I updated the source but still see the old version
 
 1. Open `chrome://extensions`.
-2. Click the refresh icon on **Insta Unsend All**.
+2. Click the refresh icon on **Unsend This Chat for Instagram**.
 3. Reload the Instagram tab. Existing tabs retain the previous content script until they are reloaded.
 4. Reopen the popup and confirm the footer shows the expected version.
 
@@ -154,22 +153,25 @@ All processing happens inside Chrome on the open Instagram page. The extension:
 ```text
 InstaUnset/
 ├── assets/
-│   ├── brand-mark.png       # Toolbar and popup identity
+│   ├── brand-mark.png       # Popup identity
+│   ├── icon-*.png           # Exact Chrome toolbar and store icon sizes
 │   └── paper-texture.png    # Popup background texture
+├── chrome-web-store/        # Store artwork, listing copy, and package tools
 ├── background.js            # Trusted pointer control and debugger lifecycle
 ├── content.js               # Chat detection, scrolling, counting, and unsend workflow
 ├── manifest.json            # Chrome Manifest V3 configuration
+├── PRIVACY.md               # Public privacy policy
 ├── popup.html               # Popup structure and accessibility labels
 ├── popup.css                # Editorial visual system and interaction states
 ├── popup.js                 # Popup state rendering and user controls
 └── README.md
 ```
 
-The installable archive is `Insta-Unsend-All.zip`.
+The installable archive is `Unsend-This-Chat-for-Instagram.zip`.
 
 ## Development
 
-The extension uses plain HTML, CSS, and JavaScript. There is no framework, dependency installation, remote script, or build step.
+The extension uses plain HTML, CSS, and JavaScript. There is no framework, dependency installation, or remote script. Reproducible store assets and ZIP packages are built by the scripts in `chrome-web-store/`.
 
 After editing:
 
@@ -186,15 +188,13 @@ After editing:
 3. Reload the Instagram tab.
 4. Test scanning before testing a permanent unsend action.
 
-To rebuild the distributable archive from the project root:
+To regenerate the store artwork and rebuild both ZIP archives from the project root:
 
 ```sh
-zip -FS Insta-Unsend-All.zip \
-  manifest.json background.js content.js \
-  popup.html popup.css popup.js README.md \
-  assets/brand-mark.png assets/paper-texture.png
-unzip -t Insta-Unsend-All.zip
+./chrome-web-store/build_package.sh
 ```
+
+Chrome Web Store submission files and paste-ready listing copy are in `chrome-web-store/`.
 
 ## Version
 
