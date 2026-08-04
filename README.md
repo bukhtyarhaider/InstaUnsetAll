@@ -16,6 +16,10 @@ Unsend This Chat for Instagram scans the currently open Instagram DM, loads olde
 
 This is an independent utility and is not affiliated with, endorsed by, or sponsored by Instagram or Meta.
 
+Website: https://bukhtyarhaider.github.io/InstaUnsetAll/
+
+Support: https://bukhtyarhaider.github.io/InstaUnsetAll/support.html
+
 ## What it does
 
 - Detects the display name and username in the open conversation.

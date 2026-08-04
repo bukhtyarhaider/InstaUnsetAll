@@ -7,9 +7,9 @@
 - **Category:** Productivity
 - **Language:** English
 - **Mature content:** No
-- **Homepage:** https://github.com/bukhtyarhaider/InstaUnsetAll
-- **Support:** https://github.com/bukhtyarhaider/InstaUnsetAll/issues
-- **Privacy policy:** https://github.com/bukhtyarhaider/InstaUnsetAll/blob/main/PRIVACY.md
+- **Homepage:** https://bukhtyarhaider.github.io/InstaUnsetAll/
+- **Support:** https://bukhtyarhaider.github.io/InstaUnsetAll/support.html
+- **Privacy policy:** https://bukhtyarhaider.github.io/InstaUnsetAll/privacy.html
 
 ## Detailed description
 

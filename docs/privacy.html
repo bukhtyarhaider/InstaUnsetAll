@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Unsend This Chat for Instagram</title>
+    <meta name="description" content="Privacy policy for Unsend This Chat for Instagram." />
+    <meta name="theme-color" content="#f6f0e2" />
+    <link rel="canonical" href="https://bukhtyarhaider.github.io/InstaUnsetAll/privacy.html" />
+    <link rel="icon" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Unsend This Chat home"><img src="assets/brand-mark.png" alt="" width="52" height="52" /><span><b>Unsend</b><i>this chat</i></span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html#how-it-works">How it works</a><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a><a class="nav-cta" href="https://github.com/bukhtyarhaider/InstaUnsetAll" target="_blank" rel="noreferrer">View source</a></nav>
+    </header>
+
+    <main id="main">
+      <section class="legal-hero shell">
+        <p class="eyebrow">Privacy policy</p>
+        <h1>Private by design,<br /><em>plain by default.</em></h1>
+        <p>Effective August 4, 2026</p>
+      </section>
+
+      <div class="legal-layout shell">
+        <aside class="legal-summary"><strong>The short version</strong><p>The extension processes the conversation you intentionally open inside your browser. It has no analytics, advertising, tracking, or developer-operated server.</p><a class="text-link" href="#data">See exactly what is handled ↓</a></aside>
+        <article class="legal-copy">
+          <p>Unsend This Chat for Instagram is an independent Chrome extension that helps a user count and unsend their own outgoing messages in the Instagram conversation they intentionally open. It is not affiliated with, endorsed by, or sponsored by Instagram or Meta.</p>
+
+          <h2 id="data">Data the extension handles</h2>
+          <p>To provide its single purpose, the extension temporarily handles information already visible in the open Instagram Direct conversation:</p>
+          <ul><li>The current Instagram conversation URL.</li><li>The visible conversation display name and username.</li><li>Visible message-row structure and content needed to distinguish the user’s outgoing messages from other conversation content.</li><li>The state of Instagram’s message controls and action menus while an unsend operation is running.</li></ul>
+          <p>This can include personally identifiable information, website content, personal communications, and the currently open thread URL. Processing happens locally in the user’s browser and only for the currently open Instagram conversation.</p>
+
+          <h2>How data is used</h2>
+          <p>The information is used only to identify the open conversation, load its visible history, count the user’s outgoing messages, and operate Instagram’s own Unsend action after the user explicitly confirms.</p>
+          <ul><li>Message content, names, usernames, URLs, and usage activity are not transmitted to the developer or any server. These items are handled transiently and locally only as described above.</li><li>No analytics, advertising, tracking pixels, or remote code are used.</li><li>User data is not sold, rented, shared, or transferred to third parties.</li><li>Passwords, cookies, authentication tokens, and payment information are not accessed or stored.</li><li>Conversation information is not persisted after the tab is reloaded or closed, or after the extension’s temporary runtime state ends.</li></ul>
+
+          <h2>Permissions</h2>
+          <p>The extension is limited to <code>https://www.instagram.com/*</code>. This access lets its local content script identify the open Direct conversation, scroll its history, count outgoing messages, and operate Instagram’s native message controls.</p>
+          <p>The Chrome <code>debugger</code> permission is used only during an explicitly confirmed unsend run. It sends trusted pointer input to expose and click Instagram’s message menu, because Instagram does not expose that menu to ordinary synthetic page events. The debugging session is released automatically when the run completes, stops, encounters an error, or the tab closes.</p>
+
+          <h2>User control and retention</h2>
+          <p>Scanning begins only after the user selects <strong>Scan this conversation</strong>. Nothing is removed during scanning. Before unsending, the extension shows the count and requires an additional permanent-action confirmation. The user can stop scanning or unsending at any time.</p>
+          <p>All processing is ephemeral. The extension has no database or developer-operated backend and retains no copy of conversation data.</p>
+
+          <h2>Security</h2>
+          <p>The extension uses Chrome Manifest V3, contains all executable code in the extension package, and validates that its actions remain tied to the selected Instagram Direct conversation.</p>
+
+          <h2>Limited Use</h2>
+          <p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+          <h2>Changes and contact</h2>
+          <p>Material changes to this policy will be published on this page with a new effective date. Questions or privacy requests can be submitted through the project’s <a href="https://github.com/bukhtyarhaider/InstaUnsetAll/issues" target="_blank" rel="noreferrer">public issue tracker</a>.</p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer"><div class="shell footer-grid"><div class="footer-brand"><img src="assets/brand-mark.png" alt="" width="56" height="56" /><p><strong>Unsend This Chat</strong><span>for Instagram</span></p></div><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav><p class="disclaimer">Independent utility. Not affiliated with, endorsed by, or sponsored by Instagram or Meta.</p></div></footer>
+  </body>
+</html>
