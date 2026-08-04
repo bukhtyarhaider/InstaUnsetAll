@@ -49,6 +49,8 @@ The use of information received from Google APIs will adhere to the Chrome Web S
 
 ## Changes and contact
 
-Material changes to this policy will be published in this file with a new effective date. Questions or privacy requests can be submitted through the project's public issue tracker:
+This extension is developed and maintained by [Bukhtyar Haider](https://github.com/bukhtyarhaider). Material changes to this policy will be published in this file with a new effective date.
+
+Questions or privacy requests can be submitted through the project's public issue tracker. Do not include Instagram credentials, private message content, or other sensitive account information:
 
 https://github.com/bukhtyarhaider/InstaUnsetAll/issues
