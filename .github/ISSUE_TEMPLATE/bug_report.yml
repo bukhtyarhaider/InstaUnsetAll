@@ -1,0 +1,88 @@
+name: Bug report
+description: Report a reproducible problem with scanning or unsending in one Instagram conversation.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Unsend This Chat. Do not include passwords, cookies, private messages, full usernames, or other sensitive account information. Redact screenshots before attaching them.
+
+  - type: input
+    id: extension-version
+    attributes:
+      label: Extension version
+      description: Find this in the extension popup footer or on chrome://extensions.
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: chrome-version
+    attributes:
+      label: Chrome version
+      description: Open chrome://version and copy only the Google Chrome version number.
+      placeholder: 140.0.0000.00
+    validations:
+      required: true
+
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where did the problem happen?
+      options:
+        - Opening or detecting the conversation
+        - Scanning and loading older messages
+        - Counting outgoing messages
+        - Starting the unsend run
+        - Unsending or retrying messages
+        - Popup layout or accessibility
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe the smallest repeatable sequence. Use generic names instead of real account or conversation details.
+      placeholder: |
+        1. Open one Instagram Direct conversation.
+        2. Open the extension and select Scan this conversation.
+        3. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the exact extension error text when available, but remove personal information.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted screenshot or additional context
+      description: Hide conversation names, usernames, profile photos, message text, and any other private information before attaching a screenshot.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety checks
+      options:
+        - label: I confirmed Instagram is set to English.
+          required: true
+        - label: I reloaded both the extension and the Instagram tab before retrying.
+          required: true
+        - label: I removed credentials, private messages, usernames, and other sensitive information from this report.
+          required: true
