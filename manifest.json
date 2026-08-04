@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Insta Unsend All",
+  "version": "1.0.0",
+  "description": "Count and unsend your outgoing messages from the currently open Instagram conversation.",
+  "permissions": [
+    "activeTab",
+    "debugger"
+  ],
+  "host_permissions": [
+    "https://www.instagram.com/*"
+  ],
+  "action": {
+    "default_title": "Insta Unsend All",
+    "default_icon": "assets/brand-mark.png",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "assets/brand-mark.png",
+    "32": "assets/brand-mark.png",
+    "48": "assets/brand-mark.png",
+    "128": "assets/brand-mark.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
