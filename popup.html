@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Unsend this chat</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header class="brand">
+        <img class="brand__mark" src="assets/brand-mark.png" alt="" />
+        <div class="brand__copy">
+          <h1><span>Unsend</span><em>this chat</em></h1>
+          <p>Outgoing messages only</p>
+        </div>
+      </header>
+
+      <section id="unsupported" class="notice notice--warning" hidden>
+        Open a specific Instagram DM conversation, reload the page, then try again.
+      </section>
+
+      <section id="chatCard" class="chat" hidden>
+        <div class="chat__avatar" aria-hidden="true" id="chatInitial">?</div>
+        <div class="chat__identity">
+          <span>Open conversation</span>
+          <strong id="chatName">Instagram user</strong>
+          <small id="chatUsername"></small>
+        </div>
+        <span class="chat__lock">Locked</span>
+      </section>
+
+      <section id="scanView" hidden>
+        <div class="notice">
+          <strong>First: a safe count.</strong>
+          The extension loads this chat and counts only your outgoing messages. Nothing is removed during scanning.
+        </div>
+        <button id="scan" class="button button--primary" type="button">Scan this conversation</button>
+      </section>
+
+      <section id="scanningView" hidden>
+        <div class="progressCard" aria-live="polite">
+          <div class="progressCard__top">
+            <div>
+              <strong id="scanTitle">Loading chat history…</strong>
+              <p id="scanText">Keep this Instagram tab open.</p>
+            </div>
+            <span id="scanPercent">…</span>
+          </div>
+          <div class="progressBar" role="progressbar" aria-label="Scanning progress">
+            <span id="scanBar" class="progressBar__value progressBar__value--pulse"></span>
+          </div>
+        </div>
+        <button id="stopScan" class="button button--secondary" type="button">Stop scan</button>
+      </section>
+
+      <section id="readyView" hidden>
+        <div class="total">
+          <strong id="eligibleTotal">0</strong>
+          <div class="total__copy">
+            <span>Messages</span>
+            <small>ready</small>
+          </div>
+        </div>
+
+        <div class="notice notice--pointer">
+          Chrome briefly shows a debugging banner while Unsend runs. Access is released automatically.
+        </div>
+
+        <label class="field" for="delay">
+          <span>Pacing</span>
+          <select id="delay">
+            <option value="1200">1.2 seconds</option>
+            <option value="2000" selected>2 sec · recommended</option>
+            <option value="3500">3.5 seconds</option>
+            <option value="5000">5 seconds</option>
+          </select>
+        </label>
+
+        <label class="confirm">
+          <input id="confirmation" type="checkbox" />
+          <span id="confirmationText">I understand this can’t be undone.</span>
+        </label>
+
+        <button id="start" class="button button--danger" type="button" disabled>
+          <span id="startLabel">Unsend</span>
+          <strong id="startCount">0</strong>
+          <span id="startNoun">messages</span>
+        </button>
+        <button id="rescan" class="textButton" type="button">Scan again</button>
+      </section>
+
+      <section id="runningView" hidden>
+        <div class="progressCard" aria-live="polite">
+          <div class="progressCard__top">
+            <div>
+              <strong id="runTitle">Unsending messages…</strong>
+              <p id="runText">Keep this Instagram tab open.</p>
+            </div>
+            <span id="runPercent">0%</span>
+          </div>
+          <div class="progressBar" role="progressbar" aria-label="Unsend progress" aria-valuemin="0" aria-valuemax="100">
+            <span id="runBar" class="progressBar__value"></span>
+          </div>
+        </div>
+        <div class="countLine"><strong id="removedCount">0</strong><span>of</span><strong id="runTotal">0</strong><span>unsent</span></div>
+        <button id="stop" class="button button--secondary" type="button">Stop</button>
+      </section>
+
+      <section id="completeView" hidden>
+        <div id="completeIcon" class="completeIcon" aria-hidden="true">✓</div>
+        <h2 id="completeTitle">Finished</h2>
+        <p id="completeText"></p>
+        <div class="countLine countLine--complete"><strong id="finalCount">0</strong><span>of</span><strong id="finalTotal">0</strong><span>unsent</span></div>
+        <button id="retryUnsend" class="button button--danger" type="button" hidden>Retry unsend</button>
+        <button id="checkAgain" class="button button--secondary" type="button">Scan this chat again</button>
+      </section>
+
+      <p id="error" class="error" role="alert" hidden></p>
+      <footer>Private by design <span aria-hidden="true">·</span> Runs only in this tab <span id="version"></span></footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
