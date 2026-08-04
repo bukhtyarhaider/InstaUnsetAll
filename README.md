@@ -16,11 +16,16 @@ Unsend This Chat for Instagram scans the currently open Instagram DM, loads olde
 
 This is an independent utility and is not affiliated with, endorsed by, or sponsored by Instagram or Meta.
 
-Website: https://bukhtyarhaider.github.io/InstaUnsetAll/
+| Project link | URL |
+| --- | --- |
+| Homepage | https://bukhtyarhaider.github.io/InstaUnsetAll/ |
+| Support guide | https://bukhtyarhaider.github.io/InstaUnsetAll/support.html |
+| Privacy policy | https://bukhtyarhaider.github.io/InstaUnsetAll/privacy.html |
+| Developer | https://bukhtyarhaider.github.io/InstaUnsetAll/developer.html |
 
-Support: https://bukhtyarhaider.github.io/InstaUnsetAll/support.html
-
-Developer: https://bukhtyarhaider.github.io/InstaUnsetAll/developer.html
+<p align="center">
+  <img src="docs/assets/product-progress.png" width="900" alt="Unsend This Chat showing outgoing-message scan progress" />
+</p>
 
 ## What it does
 
@@ -154,22 +159,39 @@ All processing happens inside Chrome on the open Instagram page. The extension:
 - Does not send conversation data to the extension author or another service.
 - Reads only the visible conversation interface needed to find message rows and Instagram’s own **Unsend** controls.
 
+The complete policy is available in [PRIVACY.md](PRIVACY.md) and on the [public privacy page](https://bukhtyarhaider.github.io/InstaUnsetAll/privacy.html).
+
+## Developer and support
+
+Unsend This Chat for Instagram is developed and maintained by [Bukhtyar Haider](https://github.com/bukhtyarhaider).
+
+- Read the [support guide](https://bukhtyarhaider.github.io/InstaUnsetAll/support.html) before filing a report.
+- Use the repository’s [guided bug-report form](https://github.com/bukhtyarhaider/InstaUnsetAll/issues/new?template=bug_report.yml) for reproducible extension problems.
+- Review [SECURITY.md](SECURITY.md) before reporting a security concern. Never place Instagram credentials, private messages, or other sensitive account information in a public issue.
+- See [CHANGELOG.md](CHANGELOG.md) for release history.
+
 ## Project structure
 
 ```text
 InstaUnset/
+├── .github/
+│   ├── ISSUE_TEMPLATE/      # Guided, privacy-aware support forms
+│   └── workflows/           # GitHub Pages deployment
 ├── assets/
 │   ├── brand-mark.png       # Popup identity
 │   ├── icon-*.png           # Exact Chrome toolbar and store icon sizes
 │   └── paper-texture.png    # Popup background texture
 ├── chrome-web-store/        # Store artwork, listing copy, and package tools
+├── docs/                    # Homepage, support, developer, privacy, and terms pages
 ├── background.js            # Trusted pointer control and debugger lifecycle
+├── CHANGELOG.md             # Release history
 ├── content.js               # Chat detection, scrolling, counting, and unsend workflow
 ├── manifest.json            # Chrome Manifest V3 configuration
 ├── PRIVACY.md               # Public privacy policy
 ├── popup.html               # Popup structure and accessibility labels
 ├── popup.css                # Editorial visual system and interaction states
 ├── popup.js                 # Popup state rendering and user controls
+├── SECURITY.md              # Private security-reporting guidance
 └── README.md
 ```
 

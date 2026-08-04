@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support guide
+    url: https://bukhtyarhaider.github.io/InstaUnsetAll/support.html
+    about: Read troubleshooting steps before opening a bug report.
+  - name: Security concern
+    url: https://github.com/bukhtyarhaider/InstaUnsetAll/security
+    about: Review private reporting guidance before sharing security details.
+  - name: Privacy policy
+    url: https://bukhtyarhaider.github.io/InstaUnsetAll/privacy.html
+    about: Learn what the extension handles locally and how to ask a privacy question.
