@@ -1,5 +1,7 @@
 # Chrome Web Store submission checklist
 
+For exact field values and checkbox selections, use `COPY_PASTE.md`.
+
 ## Before upload
 
 - [ ] Confirm `manifest.json` version is higher than any version already uploaded for this item.
@@ -10,7 +12,7 @@
 
 ## Dashboard: Package
 
-- [ ] Select **Add new item** and upload `chrome-web-store/Unsend-This-Chat-for-Instagram-v1.4.0.zip`.
+- [ ] Select **Add new item** and upload `chrome-web-store/Unsend-This-Chat-for-Instagram-v1.0.0.zip`.
 - [ ] Resolve every dashboard package warning before submission.
 
 ## Dashboard: Store listing

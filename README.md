@@ -198,4 +198,4 @@ Chrome Web Store submission files and paste-ready listing copy are in `chrome-we
 
 ## Version
 
-Current documented release: **v1.4.0**.
+Current documented release: **v1.0.0**.

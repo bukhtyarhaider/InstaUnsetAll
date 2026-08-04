@@ -25,6 +25,7 @@ What it does:
 - Requires confirmation before permanently removing anything.
 - Shows live progress and lets you stop at any time.
 - Processes conversation information locally in the current browser tab.
+- Reads only the current Instagram Direct thread URL to keep the run locked to that conversation; it does not save or transmit browsing history.
 
 What it does not do:
 
@@ -53,6 +54,6 @@ The local content script needs Instagram host access to identify the Direct conv
 
 ## Data-use disclosure
 
-The extension handles website content, personal communications, and usernames locally because those items are visible in the conversation being scanned. It does not collect, transmit, sell, share, or persist this information. It has no analytics, advertising, tracking, remote code, or developer-operated server.
+The extension handles personally identifiable information (the visible display name and username), personal communications, the current Instagram Direct thread URL, and website content locally because those items are required to identify, lock, scan, and operate the selected conversation. It does not transmit, sell, share, or persist this information. It has no analytics, advertising, tracking, remote code, or developer-operated server.
 
 Recommended initial visibility: **Unlisted** while completing reviewer and small-group testing. Change to **Public** once the reviewed build has been verified.

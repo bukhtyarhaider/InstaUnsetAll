@@ -21,7 +21,7 @@ The information is used only to identify the open conversation, load its visible
 
 The extension:
 
-- Does not collect or transmit message content, names, usernames, URLs, or usage activity to the developer or any server.
+- Does not transmit message content, names, usernames, URLs, or usage activity to the developer or any server. These items are handled transiently and locally only as described above.
 - Does not use analytics, advertising, tracking pixels, or remote code.
 - Does not sell, rent, share, or transfer user data to third parties.
 - Does not access or store passwords, cookies, authentication tokens, or payment information.
