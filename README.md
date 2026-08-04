@@ -20,6 +20,8 @@ Website: https://bukhtyarhaider.github.io/InstaUnsetAll/
 
 Support: https://bukhtyarhaider.github.io/InstaUnsetAll/support.html
 
+Developer: https://bukhtyarhaider.github.io/InstaUnsetAll/developer.html
+
 ## What it does
 
 - Detects the display name and username in the open conversation.
